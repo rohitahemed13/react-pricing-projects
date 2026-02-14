@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "planName": "Starter",
+    "price": 1500,
+    "currency": "BDT",
+    "billingCycle": "Monthly",
+    "description": "Great for beginners who want basic access and a simple fitness routine.",
+    "features": [
+      "Access to all gym equipment",
+      "Locker facility",
+      "Free fitness assessment",
+      "Access during regular hours (6AM - 10PM)",
+      "Basic workout guidance",
+      "Treadmill & cardio zone access",
+      "Stretching area access",
+      "Monthly progress tracking",
+      "Drinking water facility"
+    ]
+  },
+  {
+    "id": 2,
+    "planName": "Pro",
+    "price": 3000,
+    "currency": "BDT",
+    "billingCycle": "Monthly",
+    "description": "Perfect for regular training with expert guidance and better results.",
+    "features": [
+      "All Starter features",
+      "Personal trainer (8 sessions/month)",
+      "Customized workout plan",
+      "Diet consultation",
+      "Group classes (Cardio, HIIT, Zumba)",
+      "Strength training zone access",
+      "Body fat measurement",
+      "Priority class booking",
+      "Supplement advice"
+    ]
+  },
+  {
+    "id": 3,
+    "planName": "Elite",
+    "price": 5500,
+    "currency": "BDT",
+    "billingCycle": "Monthly",
+    "description": "Complete transformation package with premium benefits and full trainer support.",
+    "features": [
+      "All Pro features",
+      "Unlimited personal training",
+      "Body composition analysis",
+      "Flexible workout schedule",
+      "Priority support",
+      "Supplement guidance",
+      "Dedicated trainer support",
+      "InBody scan report",
+      "Nutrition meal planning",
+      "Steam & sauna access",
+      "24/7 gym access"
+    ]
+  },
+  
+  {
+    "id": 4,
+    "planName": "Student",
+    "price": 1200,
+    "currency": "BDT",
+    "billingCycle": "Monthly",
+    "description": "Affordable option designed for students who want to stay fit on a budget.",
+    "features": [
+      "Access to gym equipment",
+      "Cardio & strength zone access",
+      "Locker facility",
+      "Free fitness assessment",
+      "Basic workout plan",
+      "Access during student hours (8AM - 5PM)",
+      "Monthly progress check",
+      "Drinking water facility",
+      "Stretching & warm-up area"
+    ]
+  },
+  {
+    "id": 5,
+    "planName": "Advanced",
+    "price": 4000,
+    "currency": "BDT",
+    "billingCycle": "Monthly",
+    "description": "For experienced gym members who want structured programs and performance improvement.",
+    "features": [
+      "Full gym access",
+      "Personal trainer (12 sessions/month)",
+      "Advanced workout program",
+      "Detailed diet planning",
+      "Strength & powerlifting zone access",
+      "Body fat & muscle analysis",
+      "Supplement guidance",
+      "Group training sessions",
+      "Flexible workout timing",
+      "Priority support"
+    ]
+  },
+  {
+    "id": 6,
+    "planName": "Ultimate",
+    "price": 7500,
+    "currency": "BDT",
+    "billingCycle": "Monthly",
+    "description": "Premium fitness package with complete transformation support and exclusive benefits.",
+    "features": [
+      "Unlimited personal training",
+      "Custom transformation roadmap",
+      "Weekly body composition scan",
+      "Nutrition meal plan with follow-up",
+      "24/7 gym access",
+      "Steam & sauna access",
+      "VIP locker facility",
+      "Priority equipment booking",
+      "Private consultation sessions",
+      "Competition prep guidance",
+      "Recovery & mobility sessions",
+      "Dedicated fitness coach"
+    ]
+  }
+]
+
+
+
+
